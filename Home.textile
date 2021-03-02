@@ -3,13 +3,13 @@
 
 
 In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into a SQL-Lite database.
-
-"Dockerize Rails application":https://github.com/LaxmanReddyAileni/Websys/wiki/Dockerize
-"S3 Images Upload in Rails Application":https://github.com/LaxmanReddyAileni/Websys/wiki#2-develop-the-photosite-app-with-the-image-files-stored-in-aws-s3-services
-"Demonstration of EC2 launching Instance":https://github.com/LaxmanReddyAileni/Websys/wiki/Demonstration-of-Launching-Ec2-instance
-"Connecting EC2 with Putty and Running Docker":https://github.com/LaxmanReddyAileni/Websys/wiki/Connecting-EC2-with-Putty-and-Running-Docker
-"Demonstration of Application working successfully deployed via Docker on Ec2":https://github.com/LaxmanReddyAileni/Websys/wiki/Demonstration-of-Application-working-successfully
-"Discussion of anything NOT working":https://github.com/LaxmanReddyAileni/Websys/wiki/Discussion-of-anything-NOT-working
+* "Youtube Walkthrough":https://www.youtube.com/watch?v=T8XH7XkrJGo&t=11s
+* "Dockerize Rails application":https://github.com/LaxmanReddyAileni/Websys/wiki/Dockerize
+* "S3 Images Upload in Rails Application":https://github.com/LaxmanReddyAileni/Websys/wiki#2-develop-the-photosite-app-with-the-image-files-stored-in-aws-s3-services
+* "Demonstration of EC2 launching Instance":https://github.com/LaxmanReddyAileni/Websys/wiki/Demonstration-of-Launching-Ec2-instance
+* "Connecting EC2 with Putty and Running Docker":https://github.com/LaxmanReddyAileni/Websys/wiki/Connecting-EC2-with-Putty-and-Running-Docker
+* "Demonstration of Application working successfully deployed via Docker on Ec2":https://github.com/LaxmanReddyAileni/Websys/wiki/Demonstration-of-Application-working-successfully
+* "Discussion of anything NOT working":https://github.com/LaxmanReddyAileni/Websys/wiki/Discussion-of-anything-NOT-working
 <h2>1. Youtube Walkthrough</h2>
 
 "Link to my Youtube Video":https://www.youtube.com/watch?v=T8XH7XkrJGo&t=11s
