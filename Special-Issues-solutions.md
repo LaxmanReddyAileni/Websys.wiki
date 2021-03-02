@@ -1,12 +1,12 @@
 ##  Special ISSUE 1 - what happens when an instance stops running??
 To prevent re-setup for our environment and data. We can create our own AMI.
-
+![issue1](https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(144).png)
 Just right click on your running EC2 instance, and attend “Image” -> ”Create Image”.Notice that, your EC2 instance is going to be shut down during the image creation process.
 
-After a few minutes, your AMI is prepared to place it into use. Click on “Image” => “AMIs”
-
-You can see your just created AMI is there.
-
+After a few minutes, your AMI is prepared to place it into use. Click on “Image” => “AMIs”<br>
+![Issue1](https://photositeprojectlaxman.s3.amazonaws.com/issue1second.png)<br>
+You can see your just created AMI is there.<br>
+![AMI](https://photositeprojectlaxman.s3.amazonaws.com/Issue1.PNG)
 To configure a replacement EC2 instance press "Launch". This instance can be added to the existing security group.
 Now we can access this instance through the ssh terminal after a few minutes setting up the instance. Please log in and verify After several minutes for setting up a new instance. We are free to access that instance through the ssh terminal. Let’s log in and check.
 
@@ -26,12 +26,16 @@ Now, you are free to turn off any EC2 instance if you like!.
 7) After the image is imported as an AMI, follow the instructions for Launching Your Instance from an AMI.
 
 ## Special ISSUE 2 - what happens when you reboot an instance and what can you do?
-Option - Use [Elastic IP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
-Go to EC2 console, Press on the Elastic IPs.
-
-And press Allocate elastic Ip addresses. Right-click on that address item, and select Associate elastic Ip address. So now the instance can be chosen to set up it with IP address
-The instance is now binded with a “static” IP address. This can stop/restart at any time without changing our public IP address.
+Option - Use [Elastic IP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)<br>
+Go to EC2 console, Press on the Elastic IPs.<br>
+![Image](https://photositeprojectlaxman.s3.amazonaws.com/Issue2.png)<br>
+And press Allocate elastic Ip addresses. Right-click on that address item, and select Associate elastic Ip address. So now the instance can be chosen to set up it with IP address<br>
+![Image](https://photositeprojectlaxman.s3.amazonaws.com/Issue21.png)<br><hr>
+![Issue 2](https://photositeprojectlaxman.s3.amazonaws.com/Issue22.png)<br><hr>
+![Issue 2](https://photositeprojectlaxman.s3.amazonaws.com/Issue23.png)<br><hr>
+![Issue 2](https://photositeprojectlaxman.s3.amazonaws.com/Issue24.png)<br>
+The instance is now binded with a “static” IP address. This can stop/restart at any time without changing our public IP address.<br>
 ### Elasticbeanstalk vs Ec2
 1) EC2 is a service that allows us to provision the VPC's whereas Elastic Beanstalk is an abstraction layer that provides certain features on top of EC2
 2) In EC2 user has full control over the machine and hence need to take care of setting up security groups and load balancer whereas in Elastic Beanstalk all this comes as automated and the user just need to focus on the application rather the infrastructure.
-If you need more details on the implementation please refer to the below links which I used as a reference.[Reference](https://dev.to/farleyknight/how-to-deploy-a-rails-application-to-aws-with-docker-part-3-goh)
+If you need more details on the implementation please refer to the below links which I used as a reference. [Reference](https://dev.to/farleyknight/how-to-deploy-a-rails-application-to-aws-with-docker-part-3-goh)
