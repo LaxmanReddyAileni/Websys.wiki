@@ -5,7 +5,36 @@
 In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into a SQL-Lite database.
 
 
-<h1>1. Youtube Walkthrough</h2>
+<h2>1. Youtube Walkthrough</h2>
 
 "Link to my Youtube Video":https://www.youtube.com/watch?v=yKk_CXafUHE&feature=youtu.be
+
+<h2>Develop the Photosite app with the image files stored in AWS S3 services.</h2>
+
+* All the necessary data related to the photosite application should be stored under the SQL-Lite database. Configure the rails application and make sure it is connected to the database successfully. The core logic needs to be implemented.
+* Host Images on Amazon S3 and access the image using a generated public link in code.
+* Steps to host the images on S3 are listed below:
+   <h3>i) Create S3 Bucket</h3>
+           Click Create Bucket, enter the name of the bucket, and choose Region: US Standard 
+
+           !https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(136).png(S3 Bucket)!
+        <h3>ii) Upload folder images to the S3 Bucket</h3>
+           Once created, click on the bucket name in the list on the left and add the folder then click Upload .
+
+           !https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(137).png(Upload folder)!
+        <h3>iii) Public access to images</h3>
+        Make all the uploaded folder to public by clicking on permissions --> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this all the images in folder made public.
+
+!https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(138).png(Uploaded files)!
+!https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(139).png(Public access)!
+
+<h3>iv) We can access S3 uploaded images using the object URL as shown below. So we can use these in our project.</h3>
+!https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(140).png(Last step of S3)!
+
+ 
+
+
+
+
+
 
