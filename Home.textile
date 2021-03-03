@@ -31,7 +31,7 @@ In this project, we will create a Ruby on Rails application that implements only
         <h3>iii) Public access to images</h3>
         Make all the uploaded folder to public by clicking on permissions --> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this all the images in folder made public.
 
-!https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(138).png(Uploaded files)!
+!https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(138).png(Uploaded files)!<hr>
 !https://photositeprojectlaxman.s3.amazonaws.com/Screenshot+(139).png(Public access)!
 
 <h3>iv) We can access S3 uploaded images using the object URL as shown below. So we can use these in our project.</h3>
